@@ -30,4 +30,4 @@ def evaluate_steganography(orig_path, stego_path):
     print(f"PSNR: {psnr:.4f} dB")
     print(f"SSIM: {score_ssim:.4f}")
 
-evaluate_steganography("anhgoc.jpg", "stego.jpg")
+evaluate_steganography("anhgoc.jpg", "anhstego.jpg")
